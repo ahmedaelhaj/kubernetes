@@ -313,3 +313,4 @@ kubectl logs -f podname -n ebs-ns
 
 # Delete
 kubectl delete -f .# kubernetes
+# kubernetes
